@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="css.css">
+    <title>Formulario</title>
+</head>
+<body>
+
+    <header>
+        <h1>Crie e compartilhe seu evento.</h1>
+        <b><small class="subtitulo" > O primeiro passo, é preencher esse formulário de inscrição.</small></b>
+    </header>
+   <div class="caixa">
+      <h2 class="informacoes_evento">Informações do Evento</h2><hr>
+      <form>
+        <label class="texto" for="titulo">Título do evento:</label><label class="texto_claro"> (mínimo 8 caracteres)</label>
+        <input class="caixa_texto" type="text" id="titulo" name="titulo">
+        <label class="texto" for="link">Link do evento:</label><label class="texto_claro"> (comece com https://)</label>
+        <input class="caixa_texto" type="url" id="link" name="link">
+        <label class="texto" for="link">Whatsapp para contato</label><label class="texto_claro"> (somente números)</label>
+        <input class="caixa_texto" type="number" id="number" name="number">
+        <label class="texto" for="titulo">Informações  extras: </label>
+        <input class="caixa_texto_extra" type="text" id="titulo" name="titulo">
+        <label class="texto" for="categoria">Categoria</label>
+        <select class="opcao" id="categoria">
+            <option class="dentro_opcao_tipo" disabled selected>Tipo do evento</option>
+            <option class="dentro_opcao" value="reuniao">Reunião</option>
+            <option class="dentro_opcao" value="treinamento">Treinamento</option>
+            <option class="dentro_opcao" value="workshop">Workshop</option>
+        </select>
+        <h2 class="informacoes_evento">Privacidade</h2>
+        <label class="texto" for="email-admin">E-mail do administrador:</label><label class="texto_claro"> (digite um email válido)</label>
+        <input class="caixa_texto" type="email" id="email-admin" name="email-admin">
+        <label class="texto" for="senha">Senha de acesso para os participantes:</label><label class="texto_claro"> (mínimo 8 caracteres)</label>
+        <input class="caixa_texto" type="password" id="senha" name="senha">
+        <div class="evento">
+                <input type= "checkbox">
+                <label>Evento privado</label>
+        </div>
+        <h2 class="titulo_diaehora">Dia e hora</h2>    
+            <hr>
+            <div class="data">
+                <small class="label1">Data</small>
+                <input class="data_" type="date">
+            </div>
+            <div class="das">
+                <small class="label1">Das</small>
+                <input class="caixa__" type="time">
+            </div>
+            <div class="até">
+                <small class="label1">Até</small>
+                <input class="caixa__" type="time">
+            </div>
+            <button class="botao_salvar" type="submit">Salvar evento</button>
+      </form>
+    </div>
+   
+</body>
+</html>
